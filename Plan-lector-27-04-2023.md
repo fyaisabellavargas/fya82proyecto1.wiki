@@ -1,0 +1,3 @@
+Isabella Vargas Pérez 
+Nombre libro: Jaqué al psicoanalista 
+Lo que lei hoy:Jaque fue donde julia a investigar mas de la situación el siente que se esta acercándose mas a quien esta detrás de esta situación lisa conway y la madre de lisa conway desconfiaban un poco pero decidieron aceptar hablar con el, después de hablar con ellas se dirigió hacia donde se hospedaba antes y el secretario se sorprendió al volverlo a ver y le dijo a jaque que alguien lo vino a visitar y jaque supuso quienes eran. Más adelante jaque decidió ir a ver el profesor que le dio el libro del oso padigton a Julia antes de su muerte y fue al instituto que hay se puso a hablar con la directora que al escuchar el nombre de julia se sorprendió
